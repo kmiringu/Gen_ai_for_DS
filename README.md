@@ -21,13 +21,3 @@ SQL query (PostgreSQL) to segment active, high-value customers using CTEs and pe
 
 **Key techniques:** CTE-based query architecture, `PERCENTILE_CONT` vs `NTILE`, filter-early optimization, `CROSS JOIN` with single-row aggregate.
 
-## How to Run
-
-```bash
-pip install pandas numpy matplotlib
-jupyter notebook gen_ai_lab.ipynb
-```
-
-## Author
-
-Ken Wanjiru — Moringa School Data Science Program
